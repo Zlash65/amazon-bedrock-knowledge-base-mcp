@@ -1,12 +1,30 @@
-# Amazon Bedrock Knowledge Base MCP Server
+<div align="center">
 
-[![GitHub repo][github-repo-badge]][github-repo-link]
-[![PyPI version][pypi-version-badge]][pypi-package]
-[![PyPI downloads][pypi-downloads-badge]][pypi-package]
-[![Python version][python-version-badge]][pypi-package]
-[![License][license-badge]][license-link]
+<h1>Amazon Bedrock Knowledge Base MCP Server</h1>
 
-A powerful MCP server for querying Amazon Bedrock Knowledge Bases. Retrieve semantically relevant passages with metadata filtering, reranking, and multi-transport support.
+<p>
+  <a href="https://github.com/Zlash65/amazon-bedrock-knowledge-base-mcp"><img src="https://img.shields.io/badge/github-Zlash65%2Famazon--bedrock--knowledge--base--mcp-blue.svg?style=flat&logo=github" alt="GitHub repo"></a>
+  <a href="https://pypi.org/project/amazon-bedrock-knowledge-base-mcp/"><img src="https://img.shields.io/pypi/v/amazon-bedrock-knowledge-base-mcp?color=blue&label=pypi" alt="PyPI version"></a>
+  <a href="https://pypi.org/project/amazon-bedrock-knowledge-base-mcp/"><img src="https://img.shields.io/pypi/dm/amazon-bedrock-knowledge-base-mcp?color=blue" alt="PyPI downloads"></a>
+  <a href="https://pypi.org/project/amazon-bedrock-knowledge-base-mcp/"><img src="https://img.shields.io/pypi/pyversions/amazon-bedrock-knowledge-base-mcp?color=blue" alt="Python versions"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/pypi/l/amazon-bedrock-knowledge-base-mcp?color=blue" alt="License"></a>
+</p>
+
+<p>A powerful MCP server for querying Amazon Bedrock Knowledge Bases. Retrieve semantically relevant passages with metadata filtering, reranking, and multi-transport support.</p>
+
+<div class="toc">
+  <a href="#features">Features</a> •
+  <a href="#architecture">Architecture</a> •
+  <a href="#quick-start">Quick Start</a> •
+  <a href="#available-tools">Available Tools</a> •
+  <a href="#metadata-schema">Metadata Schema</a> •
+  <a href="#limitations">Limitations</a> •
+  <a href="#license">License</a>
+</div>
+
+</div>
+
+---
 
 ## Features
 
