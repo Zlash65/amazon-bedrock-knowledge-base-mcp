@@ -30,7 +30,7 @@ This guide walks you through setting up the Amazon Bedrock Knowledge Base MCP se
 
 ## OAuth Flow
 
-![OAuth Flow](../assets/oauth-flow.png)
+![OAuth Flow](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/main/assets/oauth-flow.png)
 
 ---
 
@@ -123,7 +123,7 @@ server {
 3. Select your **Region** (e.g., US)
 4. Click **Create Account**
 
-![Auth0 Tenant Domain Signup](../assets/auth0-tenant-domain-signup.png)
+![Auth0 Tenant Domain Signup](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/main/assets/auth0-tenant-domain-signup.png)
 
 > **Note:** Your `AUTH0_DOMAIN` will be `{tenant-domain}.{region}.auth0.com` (e.g., `amazon-bedrock-knowledge-base-mcp.us.auth0.com`)
 >
@@ -136,7 +136,7 @@ server {
 1. In the Auth0 Dashboard, go to **Applications > APIs** in the left sidebar
 2. Click the **+ Create API** button
 
-![Auth0 Create API](../assets/auth0-create-api.png)
+![Auth0 Create API](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/main/assets/auth0-create-api.png)
 
 3. In the Create API dialog:
    - **Name:** `Amazon Bedrock Knowledge Base MCP` (or your preferred name)
@@ -145,7 +145,7 @@ server {
    - **JSON Web Token (JWT) Signing Algorithm:** `RS256` (default)
 4. Click **Create**
 
-![Auth0 Create API Dialog](../assets/auth0-create-api-dialog.png)
+![Auth0 Create API Dialog](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/main/assets/auth0-create-api-dialog.png)
 
 > **Important:** The Identifier becomes your `AUTH0_AUDIENCE` environment variable.
 
@@ -157,13 +157,13 @@ This step is required for the OAuth flow to work correctly with ChatGPT.
 
 1. Go to **Settings** in the left sidebar (this opens Tenant Settings)
 
-![Auth0 Tenant Settings](../assets/auth0-tenant-settings.png)
+![Auth0 Tenant Settings](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/main/assets/auth0-tenant-settings.png)
 
 2. In the **General** tab, scroll down to **API Authorization Settings**
 3. Set **Default Audience** to the API Identifier you created (e.g., `https://your-subdomain.example.com/mcp`)
 4. Click **Save**
 
-![Auth0 API Authorization Settings](../assets/auth0-api-authorization-settings.png)
+![Auth0 API Authorization Settings](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/main/assets/auth0-api-authorization-settings.png)
 
 > **Why?** ChatGPT uses RFC 8707 `resource` parameter, but Auth0 requires the Default Audience to be set for proper token audience handling.
 >
@@ -183,7 +183,7 @@ Auth0 docs: [Dynamic Application Registration](https://auth0.com/docs/get-starte
 3. Enable the toggle
 4. Save changes
 
-![Auth0 DCR Settings](../assets/auth0-settings-dcr.png)
+![Auth0 DCR Settings](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/main/assets/auth0-settings-dcr.png)
 
 > **Warning:** Auth0 shows a notice that "anyone will be able to create applications in your tenant without a token." This is required for ChatGPT integration.
 
@@ -196,17 +196,17 @@ For DCR to work properly, you need to promote the database connection to domain 
 1. Go to **Authentication > Database** in the left sidebar
 2. Click on **Username-Password-Authentication** (the default database)
 
-![Auth0 Authentication Database](../assets/auth0-authentication-database.png)
+![Auth0 Authentication Database](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/main/assets/auth0-authentication-database.png)
 
 3. In the **Settings** tab:
 
-![Auth0 Database Settings](../assets/auth0-database-settings.png)
+![Auth0 Database Settings](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/main/assets/auth0-database-settings.png)
 
 4. Scroll down and enable both toggles:
    - **Disable Sign Ups** - Prevents unauthorized users from creating accounts
    - **Promote Connection to Domain Level** - Required for DCR to use this connection
 
-![Auth0 Database Promote Connection](../assets/auth0-database-promote-connection.png)
+![Auth0 Database Promote Connection](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/main/assets/auth0-database-promote-connection.png)
 
 5. Save changes
 
@@ -224,7 +224,7 @@ Since sign-ups are disabled, create a user manually for authentication.
    - **Password:** A secure password
 4. Click **Create**
 
-![Auth0 Create User](../assets/auth0-create-user.png)
+![Auth0 Create User](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/main/assets/auth0-create-user.png)
 
 > **Remember these credentials!** You'll need them when ChatGPT prompts you to authenticate.
 
@@ -252,7 +252,7 @@ Now connect your MCP server to ChatGPT.
 3. Check the acknowledgment box
 4. Click **Create**
 
-![ChatGPT Create App](../assets/chatgpt-create-app.png)
+![ChatGPT Create App](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/main/assets/chatgpt-create-app.png)
 
 ### 4.3: Authenticate with Auth0
 
@@ -261,12 +261,12 @@ After clicking Create, ChatGPT redirects you to Auth0 for authentication.
 1. Enter the credentials for the user you created in Step 3.6
 2. Click **Continue**
 
-![Auth0 Login](../assets/chatgpt-auth0-auth-credentials.png)
+![Auth0 Login](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/main/assets/chatgpt-auth0-auth-credentials.png)
 
 3. Auth0 will ask you to authorize ChatGPT to access your account
 4. Click **Accept** to grant access
 
-![Auth0 Authorize App](../assets/chatgpt-auth0-auth-authenticate.png)
+![Auth0 Authorize App](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/main/assets/chatgpt-auth0-auth-authenticate.png)
 
 You'll be redirected back to ChatGPT. The MCP server is now connected!
 
@@ -277,7 +277,7 @@ You'll be redirected back to ChatGPT. The MCP server is now connected!
 3. Click **More**
 4. Select your MCP server from the list
 
-![ChatGPT Select MCP](../assets/chatgpt-select-mcp.png)
+![ChatGPT Select MCP](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/main/assets/chatgpt-select-mcp.png)
 
 5. Start using the Amazon Bedrock Knowledge Base Tools!
 

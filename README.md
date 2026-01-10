@@ -20,7 +20,7 @@ A powerful MCP server for querying Amazon Bedrock Knowledge Bases. Retrieve sema
 
 ## Architecture
 
-![Architecture](assets/architecture.png)
+![Architecture](https://raw.githubusercontent.com/Zlash65/amazon-bedrock-knowledge-base-mcp/v0.1.0/assets/architecture.png)
 
 ---
 
