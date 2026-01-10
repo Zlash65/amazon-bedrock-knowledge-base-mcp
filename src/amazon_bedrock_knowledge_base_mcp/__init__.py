@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from importlib.metadata import PackageNotFoundError, version as _dist_version
 
-__version__ = '0.0.0'
+__version__ = '0.1.0'
 
 # Prefer distribution metadata when installed from a wheel/sdist, while keeping a static fallback
 # for editable/dev checkouts and semantic-release version bumping.
