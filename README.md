@@ -1,5 +1,6 @@
 # Amazon Bedrock Knowledge Base MCP Server
 
+[![GitHub repo][github-repo-badge]][github-repo-link]
 [![PyPI version][pypi-version-badge]][pypi-package]
 [![PyPI downloads][pypi-downloads-badge]][pypi-package]
 [![Python version][python-version-badge]][pypi-package]
@@ -272,6 +273,8 @@ Apache-2.0 - see [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 <!-- Badge links -->
 [pypi-package]: https://pypi.org/project/amazon-bedrock-knowledge-base-mcp/
+[github-repo-badge]: https://img.shields.io/badge/github-Zlash65%2Famazon--bedrock--knowledge--base--mcp-blue.svg?style=flat&logo=github
+[github-repo-link]: https://github.com/Zlash65/amazon-bedrock-knowledge-base-mcp
 [pypi-version-badge]: https://img.shields.io/pypi/v/amazon-bedrock-knowledge-base-mcp?color=blue&label=pypi
 [pypi-downloads-badge]: https://img.shields.io/pypi/dm/amazon-bedrock-knowledge-base-mcp?color=blue
 [python-version-badge]: https://img.shields.io/pypi/pyversions/amazon-bedrock-knowledge-base-mcp?color=blue
